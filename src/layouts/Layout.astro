@@ -1,0 +1,48 @@
+---
+import SEO from '../components/base/SEO.astro';
+import { ClientRouter } from 'astro:transitions';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  type?: 'website' | 'article' | 'software';
+}
+
+const { title, description, image, type } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <SEO 
+      title={title} 
+      description={description} 
+      image={image} 
+      type={type} 
+    />
+    <ClientRouter />
+    <slot name="head" />
+  </head>
+  <body class="bg-background-base text-text-default selection:bg-accent-primary/30 selection:text-text-default overflow-x-hidden min-h-screen flex flex-col">
+    
+    <!-- Skip to Content -->
+    <a 
+      href="#main-content" 
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-accent-primary focus:text-background-base focus:font-bold focus:rounded-md transition-all"
+    >
+      Skip to content
+    </a>
+
+    <!-- Global Background Effects (Premium) -->
+    <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+      <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-accent-primary/5 blur-[120px] rounded-full"></div>
+      <div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-accent-secondary/5 blur-[120px] rounded-full"></div>
+    </div>
+
+    <main id="main-content" class="relative z-0 flex-1">
+      <slot />
+    </main>
+  </body>
+</html>

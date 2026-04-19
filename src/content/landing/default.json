@@ -1,0 +1,94 @@
+{
+  "hero": {
+    "badge": "Infrastructure v1.0",
+    "title": "Build the Future with Neural Operations",
+    "titleGradient": "Neural Operations",
+    "subtitle": "A next-generation platform engineered for speed, precision, and visual impact. Powered by AI, delivered via JSON-driven architecture.",
+    "ctaText": "Deploy Infrastructure",
+    "ctaLink": "#features",
+    "nodes": [
+      {
+        "label": "Websites",
+        "icon": "Globe",
+        "color": "accent"
+      },
+      {
+        "label": "Automations",
+        "icon": "Zap",
+        "color": "secondary"
+      },
+      {
+        "label": "Security",
+        "icon": "Shield",
+        "color": "accent"
+      },
+      {
+        "label": "Intelligence",
+        "icon": "Brain",
+        "color": "secondary"
+      }
+    ]
+  },
+  "features": {
+    "type": "tabs",
+    "title": "Premium Ecosystem",
+    "items": [
+      {
+        "id": "websites",
+        "title": "Dynamic Platforms",
+        "badge": "Frontend",
+        "tagline": "Blazing fast digital experiences",
+        "description": "High-performance websites built with Astro 5 and React 19. Optimized for Core Web Vitals and SEO from day zero.",
+        "icon": "Layout",
+        "accentColor": "#00f0ff",
+        "features": [
+          "Astro 5 Islands",
+          "React 19 Interactivity",
+          "Tailwind v4 Engine",
+          "Edge Optimized"
+        ],
+        "ctaText": "View Templates",
+        "ctaLink": "/templates"
+      },
+      {
+        "id": "automations",
+        "title": "Neural Context",
+        "badge": "Backend",
+        "tagline": "AI-Driven Workflow Engine",
+        "description": "Intelligent automations that handle the heavy lifting. Integrated with Notion, Stripe, and custom LLM workflows.",
+        "icon": "Bot",
+        "accentColor": "#7b61ff",
+        "features": [
+          "LLM Integration",
+          "Workflow Designer",
+          "Error Recovery",
+          "Scalable Workers"
+        ],
+        "ctaText": "Try Automation",
+        "ctaLink": "/automations"
+      },
+      {
+        "id": "security",
+        "title": "Quantum Guard",
+        "badge": "Infrastructure",
+        "tagline": "Zero-Trust Security Design",
+        "description": "Enterprise-grade security protocols ensuring your data remains private and your infrastructure stays resilient.",
+        "icon": "ShieldCheck",
+        "accentColor": "#00ff88",
+        "features": [
+          "Zero-Trust Access",
+          "Automated Patching",
+          "Threat Detection",
+          "Encrypted Storage"
+        ],
+        "ctaText": "Security Audit",
+        "ctaLink": "/security"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Neural Operations | Infrastructure v1.0",
+    "description": "Next-generation platform engineered for speed, precision, and visual impact. Powered by AI, delivered via JSON-driven architecture.",
+    "type": "website"
+  }
+}

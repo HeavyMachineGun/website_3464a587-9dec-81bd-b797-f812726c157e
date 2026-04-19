@@ -1,0 +1,27 @@
+---
+import RootLayout from '../layouts/RootLayout.astro';
+import Header from '../components/astro/Header.astro';
+import { SplitSection } from '../components/react/SplitSection';
+import { Button } from '../components/react/ui/Button';
+---
+
+<RootLayout title="Split Screen Demo | Deep Dark">
+  <Header slot="header" />
+  
+  <div class="pt-20">
+    <SplitSection client:load />
+  </div>
+
+  <section class="py-32 px-6 bg-accent-primary text-black">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+      <div>
+        <h2 class="text-4xl md:text-6xl font-black tracking-tighter mb-4">READY TO SCALE?</h2>
+        <p class="font-medium text-black/70">Transform your business with ultra-performant digital infrastructure.</p>
+      </div>
+      <button class="px-10 py-4 bg-black text-white rounded-full font-bold text-lg hover:scale-105 transition-transform active:scale-95">
+        Book a Consultation
+      </button>
+    </div>
+  </section>
+
+</RootLayout>

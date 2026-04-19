@@ -1,0 +1,24 @@
+---
+import RootLayout from '../layouts/RootLayout.astro';
+import Header from '../components/astro/Header.astro';
+import { BentoGrid } from '../components/react/BentoGrid';
+---
+
+<RootLayout title="Bento Grid Demo | Deep Dark">
+  <Header slot="header" />
+  
+  <div class="pt-32">
+    <BentoGrid client:load />
+  </div>
+  
+  <section class="py-24 px-6 border-t border-white/5">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Why Bento?</h2>
+      <p class="text-text-secondary leading-relaxed">
+        The Bento Grid layout allow us to communicate information hierarchy visually. 
+        Important features get more real estate, while supporting features provide context without clutter.
+      </p>
+    </div>
+  </section>
+
+</RootLayout>

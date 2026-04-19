@@ -1,0 +1,8 @@
+#:schema https://raw.githubusercontent.com/cloudflare/wrangler-schemas/update-pages-schema/pages-config-schema.json
+name = "tamplate-websites"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+[vars]
+# Add environment variables here if needed
+# APP_URL = "https://tamplate-websites.pages.dev"

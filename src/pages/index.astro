@@ -1,0 +1,36 @@
+---
+import RootLayout from '../layouts/RootLayout.astro';
+import Header from '../components/astro/Header.astro';
+import { HeroStory } from '../components/react/HeroStory';
+import { BentoGrid } from '../components/react/BentoGrid';
+import { SplitSection } from '../components/react/SplitSection';
+---
+
+<RootLayout title="Deep Dark Showcase | Premium Performance">
+  <Header slot="header" />
+  
+  <HeroStory client:load />
+  
+  <div id="showcase" class="space-y-32">
+    <BentoGrid client:visible />
+    <SplitSection client:visible />
+  </div>
+
+  <footer slot="footer" class="py-20 px-6 border-t border-white/5 bg-[#050505]">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+      <div class="text-2xl font-black">
+        DEEP/DARK<span class="text-accent-primary">.</span>
+      </div>
+      
+      <div class="flex gap-10">
+        <a href="#" class="text-text-muted hover:text-white transition-colors">Twitter</a>
+        <a href="#" class="text-text-muted hover:text-white transition-colors">LinkedIn</a>
+        <a href="#" class="text-text-muted hover:text-white transition-colors">GitHub</a>
+      </div>
+      
+      <div class="text-text-muted text-sm">
+        © 2026 Cyber Legacy Studio. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</RootLayout>
